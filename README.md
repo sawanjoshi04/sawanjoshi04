@@ -1,10 +1,10 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4AB8FF,100:0A0A0A&height=210&section=header&text=SAWAN%20JOSHI&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%2FCV%20%E2%80%A2%20IoT%20%26%20Automation&descAlignY=58&descSize=18" width="100%" alt="Sawan Joshi Banner" />
+﻿<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4AB8FF,100:0A0A0A&height=210&section=header&text=SAWAN%20JOSHI&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%E2%80%A2%20AI%2FCV%20%E2%80%A2%20IoT%20%26%20Automation&descAlignY=58&descSize=18" width="100%" alt="Sawan Joshi Banner" />
 </div>
 
 <div align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4AB8FF&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%40+Skywarden;React+%7C+Node.js+%7C+Python+%7C+AI%2FCV+%7C+IoT;Building+scalable+web+apps+%26+monitoring+systems;Turning+complex+problems+into+clean+solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4AB8FF&center=true&vCenter=true&width=720&lines=Software+Developer+%40+Skywarden;React+%7C+Node.js+%7C+Python+%7C+AI%2FCV+%7C+IoT;Building+scalable+web+apps+%26+monitoring+systems;Turning+complex+problems+into+clean+solutions" alt="Typing SVG" />
   </a>
 </div>
 
@@ -27,10 +27,10 @@
 
 ## 👋 About Me
 
-Hi, I'm **Sawan Joshi** — a Full-Stack Developer from India who loves building practical software that solves real-world problems. I work across the **MERN stack**, **Python**, **AI/Computer Vision**, and **IoT/industrial systems**, from pixel-perfect React interfaces to backend APIs, databases, and hardware-connected dashboards.
+Hi, I'm **Sawan Joshi** — a Software Developer from India who loves building practical software that solves real-world problems. I work across the **MERN stack**, **Python**, **AI/Computer Vision**, and **IoT/industrial systems**, from pixel-perfect React interfaces to backend APIs, databases, and hardware-connected dashboards.
 
 - 💼 Currently working as **Junior Software Developer @ Skywarden** (Dec 2026 – Present)
-- 🏢 Previously **Full Stack Developer @ Maaktek Solutions** (Dec 2025 – Nov 2026)
+- 🏢 Previously with **Maaktek Solutions** (Dec 2025 – Nov 2026)
 - 🎓 **MCA** — Graphic Era Hill University, Haldwani (2023 – 2025)
 - 🎓 **BCA** — Amrapali Institute of Technology & Science, Haldwani (2020 – 2023)
 - 🚀 Passionate about **AI/Computer Vision, Industrial IoT, Factory 4.0, and defense-grade platforms**
@@ -108,7 +108,7 @@ Hi, I'm **Sawan Joshi** — a Full-Stack Developer from India who loves building
 </table>
 
 **What I work on:**
-- Building scalable full-stack web apps with **React, Node.js/Express, MariaDB/MySQL**
+- Building scalable web apps with **React, Node.js/Express, MariaDB/MySQL**
 - Designing **REST APIs**, microservices, and real-time dashboards
 - Engineering **IoT / industrial monitoring** solutions with MQTT, Chart.js, and containerized deployments
 - Developing **AI & Computer Vision** systems with PyTorch and OpenCV
@@ -150,7 +150,7 @@ Unsupervised anomaly-detection system for automated quality assurance in automot
 ### 📋 IETM Level 4/5 Platform — Indian Navy Radar Systems
 > *Defense Project · In Progress*
 
-Full-stack, database-driven Interactive Electronic Technical Manual (JSG 0852:2019 compliant) with 3D fault diagnosis, offline AI assistant, and 200+ language support — built for air-gapped / shipboard deployment.
+Database-driven Interactive Electronic Technical Manual (JSG 0852:2019 compliant) with 3D fault diagnosis, offline AI assistant, and 200+ language support — built for air-gapped / shipboard deployment.
 
 - 📚 **IETM Engine:** PHP 8 + MySQL + JS + Three.js (~13.7k LOC), Level 4/5 compliant
 - 🧩 **Expert System:** DB-driven YES/NO fault-diagnosis trees → direct repair steps; 8 root faults / 56 nodes / 159 steps
@@ -189,7 +189,7 @@ Real-time Visual-Inertial Odometry on an SL1680 companion computer interfacing A
 
 ---
 
-### 🛡️ GuardDef — Full-Stack Web Platform
+### 🛡️ GuardDef — Web Platform
 > *Company Project · Completed*
 
 Professional enterprise platform engineered from database schema to high-performance client interface. Responsive UI, secure REST APIs, and optimized full-stack lifecycle.
