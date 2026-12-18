@@ -192,7 +192,7 @@ Real-time Visual-Inertial Odometry on an SL1680 companion computer interfacing A
 ### 🛡️ GuardDef — Web Platform
 > *Company Project · Completed*
 
-Professional enterprise platform engineered from database schema to high-performance client interface. Responsive UI, secure REST APIs, and optimized full-stack lifecycle.
+Professional enterprise platform engineered from database schema to high-performance client interface. Responsive UI, secure REST APIs, and optimized end-to-end lifecycle.
 
 `React` `Node.js` `MariaDB` `REST API` `Docker`
 
@@ -210,7 +210,7 @@ Professional enterprise platform engineered from database schema to high-perform
 ### 📷 SanStudio — Photography & Photoshoots
 > *Personal Practice Project · Completed*
 
-Full-stack photography booking platform with real-time calendar, image uploads, and admin dashboard.
+End-to-end photography booking platform with real-time calendar, image uploads, and admin dashboard.
 
 - 📅 Real-time booking calendar with admin dashboard
 - ☁️ Cloudinary image uploads + responsive Tailwind UI
