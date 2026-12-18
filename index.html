@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Sawan Joshi — Software Developer @ Skywarden | React, Node.js, Python, AI/CV, IoT & Automation." />
+<title>Sawan Joshi — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #06080d;
+    --bg-soft: #0b1018;
+    --card: rgba(255, 255, 255, 0.035);
+    --card-hover: rgba(74, 184, 255, 0.07);
+    --line: rgba(255, 255, 255, 0.08);
+    --text: #eef4fb;
+    --muted: #8b98a9;
+    --accent: #4ab8ff;
+    --accent-2: #7c6bff;
+    --accent-3: #31e6a1;
+    --warn: #ffcf5c;
+    --pink: #ff6b8b;
+    --radius: 20px;
+    --max: 1120px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: rgba(74, 184, 255, 0.35); color: #fff; }
+
+  .bg-fx { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+  .bg-fx::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size: 62px 62px;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 75%);
+  }
+  .orb { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .5; animation: drift 18s ease-in-out infinite alternate; }
+  .orb.a { width: 520px; height: 520px; background: #1f6fff; top: -220px; left: -120px; }
+  .orb.b { width: 460px; height: 460px; background: #7c6bff; top: 18%; right: -180px; animation-delay: -6s; }
+  .orb.c { width: 420px; height: 420px; background: #0f8f74; bottom: -180px; left: 28%; animation-delay: -12s; opacity: .32; }
+  @keyframes drift {
+    from { transform: translate3d(0,0,0) scale(1); }
+    to   { transform: translate3d(40px, 50px, 0) scale(1.12); }
+  }
+
+  .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+
+  /* NAV */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(16px);
+    background: rgba(6, 8, 13, 0.72);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .4px; color: var(--text); text-decoration: none; }
+  .brand .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px rgba(74,184,255,.16), 0 0 18px var(--accent);
+  }
+  .nav-links { display: flex; gap: 26px; list-style: none; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 500; transition: color .25s; }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-cta {
+    color: #06121e !important; background: var(--accent); padding: 9px 16px; border-radius: 999px;
+    font-weight: 700 !important; font-size: .84rem !important; transition: box-shadow .25s, transform .25s !important;
+  }
+  .nav-cta:hover { box-shadow: 0 0 22px rgba(74,184,255,.55); transform: translateY(-1px); }
+
+  /* HERO */
+  .hero { padding: 84px 0 56px; display: grid; grid-template-columns: 1.25fr .85fr; gap: 48px; align-items: center; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'JetBrains Mono', monospace; font-size: .76rem; color: var(--accent-3);
+    border: 1px solid rgba(49,230,161,.3); background: rgba(49,230,161,.08);
+    padding: 6px 12px; border-radius: 999px; margin-bottom: 22px;
+  }
+  .pill .pulse { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-3); box-shadow: 0 0 0 4px rgba(49,230,161,.16); animation: pulse 2s infinite; }
+  @keyframes pulse { 50% { opacity: .45; } }
+  h1 { font-size: clamp(2.7rem, 6vw, 4.6rem); line-height: 1.02; font-weight: 900; letter-spacing: -2.5px; }
+  h1 .grad {
+    background: linear-gradient(100deg, #4ab8ff 5%, #8f7bff 52%, #31e6a1 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .role { margin-top: 18px; font-size: clamp(1.05rem, 2vw, 1.32rem); color: #cfe3f7; font-weight: 600; }
+  .role .muted { color: var(--muted); font-weight: 400; }
+  .lead { margin-top: 14px; max-width: 540px; color: var(--muted); font-size: .98rem; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px; text-decoration: none;
+    padding: 12px 20px; border-radius: 12px; font-weight: 700; font-size: .9rem;
+    border: 1px solid var(--line); color: var(--text); background: var(--card);
+    transition: transform .25s, border-color .25s, background .25s, box-shadow .25s;
+  }
+  .btn:hover { transform: translateY(-2px); border-color: rgba(74,184,255,.45); background: var(--card-hover); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  .btn.primary { background: linear-gradient(120deg, #4ab8ff, #6f8cff); color: #05131f; border: none; box-shadow: 0 8px 26px rgba(74,184,255,.32); }
+  .btn.primary:hover { box-shadow: 0 10px 34px rgba(74,184,255,.5); }
+  .hero-stats { display: flex; gap: 30px; margin-top: 38px; flex-wrap: wrap; }
+  .stat .n { font-size: 1.5rem; font-weight: 800; color: var(--text); letter-spacing: -0.5px; }
+  .stat .l { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1.4px; margin-top: 2px; }
+
+  /* HERO CARD */
+  .id-card {
+    position: relative; padding: 28px; border-radius: 26px;
+    border: 1px solid var(--line);
+    background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.015));
+    backdrop-filter: blur(14px);
+    box-shadow: 0 30px 70px rgba(0,0,0,.55);
+    overflow: hidden;
+  }
+  .id-card::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px;
+    background: linear-gradient(140deg, rgba(74,184,255,.6), transparent 35%, transparent 65%, rgba(124,107,255,.5));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude;
+    pointer-events: none;
+  }
+  .id-top { display: flex; align-items: center; gap: 16px; }
+  .avatar {
+    width: 76px; height: 76px; border-radius: 22px; object-fit: cover;
+    border: 2px solid rgba(74,184,255,.5);
+    box-shadow: 0 0 26px rgba(74,184,255,.28);
+  }
+  .id-name { font-weight: 800; font-size: 1.15rem; }
+  .id-handle { color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: .8rem; }
+  .id-lines { margin-top: 20px; font-family: 'JetBrains Mono', monospace; font-size: .78rem; color: var(--muted); line-height: 1.9; }
+  .id-lines b { color: var(--text); font-weight: 600; }
+  .id-lines .k { color: var(--accent-2); }
+  .id-lines .s { color: var(--accent-3); }
+  .id-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .tag {
+    font-size: .72rem; padding: 5px 10px; border-radius: 999px;
+    border: 1px solid var(--line); color: #b9c9dd; background: rgba(255,255,255,.03);
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .tag.a { color: var(--accent); border-color: rgba(74,184,255,.35); background: rgba(74,184,255,.08); }
+  .tag.g { color: var(--accent-3); border-color: rgba(49,230,161,.3); background: rgba(49,230,161,.07); }
+
+  /* SECTION */
+  section { padding: 70px 0 10px; }
+  .kicker { font-family: 'JetBrains Mono', monospace; color: var(--accent); font-size: .76rem; letter-spacing: 2px; text-transform: uppercase; }
+  h2 { font-size: clamp(1.7rem, 3.4vw, 2.35rem); letter-spacing: -1px; font-weight: 800; margin-top: 8px; }
+  .sub { color: var(--muted); margin-top: 8px; max-width: 620px; font-size: .95rem; }
+  .section-head { margin-bottom: 32px; }
+
+  /* ABOUT GRID */
+  .about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; }
+  .panel {
+    border: 1px solid var(--line); background: var(--card); border-radius: var(--radius);
+    padding: 26px; transition: border-color .3s, transform .3s, background .3s;
+  }
+  .panel:hover { border-color: rgba(74,184,255,.28); background: var(--card-hover); transform: translateY(-3px); }
+  .panel h3 { font-size: 1.02rem; margin-bottom: 12px; }
+  .panel p { color: var(--muted); font-size: .92rem; }
+  .about-list { list-style: none; display: grid; gap: 12px; margin-top: 4px; }
+  .about-list li { display: flex; gap: 12px; align-items: flex-start; color: #c7d5e6; font-size: .92rem; }
+  .about-list .ic { color: var(--accent); margin-top: 2px; }
+  .edu-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+  .edu-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .edu-item .deg { font-weight: 700; font-size: .93rem; }
+  .edu-item .inst { color: var(--muted); font-size: .84rem; }
+  .edu-item .yr { color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: .74rem; margin-top: 2px; }
+
+  /* SKILLS */
+  .skill-groups { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .skill-card {
+    border: 1px solid var(--line); border-radius: 16px; padding: 20px;
+    background: var(--card); transition: .3s;
+  }
+  .skill-card:hover { border-color: rgba(74,184,255,.35); background: var(--card-hover); transform: translateY(-3px); }
+  .skill-card h4 { font-size: .86rem; font-weight: 700; color: var(--text); margin-bottom: 12px; display: flex; gap: 8px; align-items: center; }
+  .skill-card h4 span { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+  .chip {
+    font-size: .74rem; padding: 5px 10px; border-radius: 8px;
+    border: 1px solid var(--line); color: #b8c8dc; background: rgba(255,255,255,.025);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* EXPERIENCE */
+  .timeline { position: relative; display: grid; gap: 16px; padding-left: 26px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--accent), var(--accent-2), transparent); opacity: .55; }
+  .job { position: relative; border: 1px solid var(--line); background: var(--card); border-radius: 16px; padding: 20px 22px; transition: .3s; }
+  .job:hover { border-color: rgba(74,184,255,.32); transform: translateX(4px); background: var(--card-hover); }
+  .job::before { content: ""; position: absolute; left: -25px; top: 25px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(74,184,255,.15); }
+  .job-top { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; align-items: baseline; }
+  .job h3 { font-size: 1rem; }
+  .job .co { color: var(--accent); font-size: .86rem; font-weight: 600; margin-top: 2px; }
+  .job .when { font-family: 'JetBrains Mono', monospace; font-size: .72rem; color: var(--muted); white-space: nowrap; }
+  .job p { color: var(--muted); font-size: .88rem; margin-top: 10px; }
+
+  /* PROJECTS */
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .proj {
+    position: relative; border: 1px solid var(--line); border-radius: 18px; padding: 24px;
+    background: linear-gradient(165deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+    display: flex; flex-direction: column; gap: 12px; overflow: hidden;
+    transition: transform .3s, border-color .3s, box-shadow .3s;
+  }
+  .proj::after {
+    content: ""; position: absolute; width: 180px; height: 180px; border-radius: 50%;
+    background: var(--glow, rgba(74,184,255,.18)); filter: blur(55px); right: -70px; top: -70px; opacity: .8;
+    transition: opacity .3s;
+  }
+  .proj:hover { transform: translateY(-5px); border-color: rgba(74,184,255,.35); box-shadow: 0 22px 50px rgba(0,0,0,.45); }
+  .proj-head { display: flex; align-items: center; gap: 12px; }
+  .proj-ico {
+    width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+    background: rgba(74,184,255,.1); border: 1px solid rgba(74,184,255,.25); font-size: 1.1rem;
+  }
+  .proj h3 { font-size: 1.02rem; letter-spacing: -0.2px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px; font-size: .66rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: .8px; padding: 4px 9px; border-radius: 999px;
+    border: 1px solid var(--line); color: var(--muted); width: fit-content;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .badge.live { color: var(--accent-3); border-color: rgba(49,230,161,.35); background: rgba(49,230,161,.08); }
+  .badge.wip { color: var(--warn); border-color: rgba(255,207,92,.35); background: rgba(255,207,92,.08); }
+  .badge.done { color: var(--accent); border-color: rgba(74,184,255,.35); background: rgba(74,184,255,.08); }
+  .proj p { color: var(--muted); font-size: .88rem; }
+  .proj ul { list-style: none; display: grid; gap: 6px; }
+  .proj li { font-size: .84rem; color: #bfd0e3; padding-left: 16px; position: relative; }
+  .proj li::before { content: "▹"; position: absolute; left: 0; color: var(--accent); }
+  .proj .chips { margin-top: auto; padding-top: 4px; }
+  .proj a.link { color: var(--accent); font-size: .82rem; font-weight: 600; text-decoration: none; }
+  .proj a.link:hover { text-decoration: underline; }
+  .proj.wide { grid-column: 1 / -1; }
+
+  /* CONTACT */
+  .contact {
+    margin: 70px 0 40px; padding: 38px; border-radius: 26px; text-align: center;
+    border: 1px solid var(--line); position: relative; overflow: hidden;
+    background: linear-gradient(150deg, rgba(74,184,255,.09), rgba(124,107,255,.06) 55%, rgba(255,255,255,.015));
+  }
+  .contact h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); }
+  .contact p { color: var(--muted); margin: 10px auto 24px; max-width: 520px; font-size: .94rem; }
+  .contact-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+  .contact-card {
+    display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text);
+    border: 1px solid var(--line); background: rgba(0,0,0,.25); border-radius: 12px; padding: 11px 16px;
+    font-size: .85rem; font-weight: 600; transition: .25s;
+  }
+  .contact-card:hover { border-color: rgba(74,184,255,.4); color: var(--accent); transform: translateY(-2px); background: rgba(74,184,255,.07); }
+  .contact-card .ic { color: var(--accent); }
+
+  footer { padding: 26px 0 34px; text-align: center; color: var(--muted); font-size: .78rem; }
+  footer .heart { color: var(--pink); }
+
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; gap: 34px; padding-top: 56px; }
+    .about-grid { grid-template-columns: 1fr; }
+    .skill-groups { grid-template-columns: repeat(2, 1fr); }
+    .projects { grid-template-columns: 1fr; }
+    .nav-links li:not(:last-child) { display: none; }
+  }
+  @media (max-width: 560px) {
+    .skill-groups { grid-template-columns: 1fr; }
+    .hero-stats { gap: 20px; }
+    .contact { padding: 26px 18px; }
+    .job-top { flex-direction: column; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="bg-fx" aria-hidden="true">
+  <div class="orb a"></div>
+  <div class="orb b"></div>
+  <div class="orb c"></div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="dot"></span> sawanjoshi04</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a class="nav-cta" href="https://my-portfolio-inky-six-89.vercel.app/" target="_blank" rel="noopener">Portfolio ↗</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <!-- HERO -->
+  <section class="hero" style="padding-bottom:20px">
+    <div>
+      <div class="pill"><span class="pulse"></span> Open to opportunities · Noida, India</div>
+      <h1>Sawan <span class="grad">Joshi</span></h1>
+      <div class="role">Software Developer <span class="muted">@ Skywarden</span></div>
+      <p class="lead">I build scalable web applications, real-time industrial dashboards, and AI/Computer Vision systems — from clean React interfaces and REST APIs to IoT pipelines running on Raspberry Pi.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://my-portfolio-inky-six-89.vercel.app/" target="_blank" rel="noopener">View Portfolio ↗</a>
+        <a class="btn" href="mailto:sawanjoshi04@gmail.com">✉ Email Me</a>
+        <a class="btn" href="https://linkedin.com/in/sawanjoshi04" target="_blank" rel="noopener">in LinkedIn</a>
+        <a class="btn" href="https://github.com/sawanjoshi04" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="n">1+ yr</div><div class="l">Experience</div></div>
+        <div class="stat"><div class="n">6+</div><div class="l">Projects</div></div>
+        <div class="stat"><div class="n">25+</div><div class="l">Technologies</div></div>
+        <div class="stat"><div class="n">95%</div><div class="l">Manual Effort Saved</div></div>
+      </div>
+    </div>
+
+    <div class="id-card">
+      <div class="id-top">
+        <img class="avatar" src="https://avatars.githubusercontent.com/u/227327024?v=4" alt="Sawan Joshi" />
+        <div>
+          <div class="id-name">Sawan Joshi</div>
+          <div class="id-handle">@sawanjoshi04</div>
+        </div>
+      </div>
+      <div class="id-lines">
+        <div><span class="k">const</span> role = <span class="s">"Software Developer"</span>;</div>
+        <div><span class="k">const</span> company = <span class="s">"Skywarden"</span>;</div>
+        <div><span class="k">const</span> stack = [<span class="s">"React"</span>, <span class="s">"Node.js"</span>, <span class="s">"Python"</span>];</div>
+        <div><span class="k">const</span> focus = [<span class="s">"AI/CV"</span>, <span class="s">"IoT"</span>, <span class="s">"Automation"</span>];</div>
+        <div><span class="k">const</span> email = <span class="s">"sawanjoshi04@gmail.com"</span>;</div>
+      </div>
+      <div class="id-tags">
+        <span class="tag a">React</span>
+        <span class="tag a">Node.js</span>
+        <span class="tag a">Python</span>
+        <span class="tag g">PyTorch</span>
+        <span class="tag g">OpenCV</span>
+        <span class="tag">MQTT</span>
+        <span class="tag">Raspberry Pi</span>
+        <span class="tag">Docker</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="reveal">
+    <div class="section-head">
+      <div class="kicker">01 — About</div>
+      <h2>Building things that actually work.</h2>
+      <p class="sub">A quick snapshot of who I am, how I work, and where I've studied.</p>
+    </div>
+    <div class="about-grid">
+      <div class="panel">
+        <h3>👋 Who I am</h3>
+        <p>I'm a Software Developer from India who loves building practical software that solves real-world problems. I work across the MERN stack, Python, AI/Computer Vision, and IoT/industrial systems — from pixel-perfect React interfaces to backend APIs, databases, and hardware-connected dashboards.</p>
+        <ul class="about-list" style="margin-top:16px">
+          <li><span class="ic">▹</span> Currently <b>Software Developer @ Skywarden</b> (Dec 2026 – Present)</li>
+          <li><span class="ic">▹</span> Previously with <b>Maaktek Solutions</b> (Dec 2025 – Nov 2026)</li>
+          <li><span class="ic">▹</span> Passionate about <b>AI/CV, Industrial IoT, Factory 4.0 & defense platforms</b></li>
+          <li><span class="ic">▹</span> Based in <b>Noida, India</b> · Open to collaboration & new opportunities</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>🎓 Education</h3>
+        <div class="edu-item">
+          <div class="deg">Master of Computer Application (MCA)</div>
+          <div class="inst">Graphic Era Hill University, Haldwani</div>
+          <div class="yr">Nov 2023 – Jun 2025</div>
+        </div>
+        <div class="edu-item">
+          <div class="deg">Bachelor of Computer Application (BCA)</div>
+          <div class="inst">Amrapali Institute of Technology &amp; Science, Haldwani</div>
+          <div class="yr">Mar 2020 – Jun 2023</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="reveal">
+    <div class="section-head">
+      <div class="kicker">02 — Skills</div>
+      <h2>My toolbox</h2>
+      <p class="sub">Languages, frameworks, databases, tooling, and the languages I speak best.</p>
+    </div>
+    <div class="skill-groups">
+      <div class="skill-card">
+        <h4><span></span>Languages &amp; Libraries</h4>
+        <div class="chips">
+          <span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Node.js</span>
+          <span class="chip">Express</span><span class="chip">HTML5</span><span class="chip">CSS3</span>
+          <span class="chip">Tailwind</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">C</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4><span></span>Databases &amp; Tools</h4>
+        <div class="chips">
+          <span class="chip">MariaDB</span><span class="chip">MySQL</span><span class="chip">Docker</span>
+          <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Vite</span>
+          <span class="chip">VS Code</span><span class="chip">Apache</span><span class="chip">WordPress</span><span class="chip">Wix Studio</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4><span></span>DevOps, IoT &amp; AI</h4>
+        <div class="chips">
+          <span class="chip">Vercel</span><span class="chip">Netlify</span><span class="chip">Raspberry Pi</span>
+          <span class="chip">MQTT</span><span class="chip">SSH/VNC</span><span class="chip">PyTorch</span>
+          <span class="chip">OpenCV</span><span class="chip">Anomaly Detection</span><span class="chip">Three.js</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4><span></span>AI Tools &amp; Soft Skills</h4>
+        <div class="chips">
+          <span class="chip">Cursor</span><span class="chip">Antigravity</span><span class="chip">ChatGPT</span>
+          <span class="chip">Gemini</span><span class="chip">Claude</span><span class="chip">Teamwork</span>
+          <span class="chip">Problem Solving</span><span class="chip">Communication</span><span class="chip">Adaptable</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="reveal">
+    <div class="section-head">
+      <div class="kicker">03 — Experience</div>
+      <h2>Where I've worked</h2>
+    </div>
+    <div class="timeline">
+      <div class="job">
+        <div class="job-top">
+          <div>
+            <h3>Software Developer</h3>
+            <div class="co">Skywarden</div>
+          </div>
+          <div class="when">Dec 2026 – Present</div>
+        </div>
+        <p>Working on full-stack web development, building scalable applications, designing REST APIs and microservices, and contributing to innovative software solutions with clean, maintainable code.</p>
+        <div class="chips" style="margin-top:12px">
+          <span class="chip">Full-Stack Development</span><span class="chip">REST APIs</span><span class="chip">Microservices</span><span class="chip">Problem Solving</span>
+        </div>
+      </div>
+      <div class="job">
+        <div class="job-top">
+          <div>
+            <h3>Full Stack Developer</h3>
+            <div class="co">Maaktek Solutions</div>
+          </div>
+          <div class="when">Dec 2025 – Nov 2026</div>
+        </div>
+        <p>Built responsive, user-friendly applications with the MERN ecosystem, pixel-perfect React + Vite interfaces, robust REST APIs, complex MariaDB/MySQL operations, real-time industrial IoT dashboards with Chart.js, and Dockerized CI/CD workflows.</p>
+        <div class="chips" style="margin-top:12px">
+          <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">MariaDB</span><span class="chip">Chart.js</span><span class="chip">Docker</span><span class="chip">CI/CD</span>
+        </div>
+      </div>
+      <div class="job">
+        <div class="job-top">
+          <div>
+            <h3>Full Stack Developer Intern</h3>
+            <div class="co">Maaktek Solutions</div>
+          </div>
+          <div class="when">Sep 2025 – Dec 2025</div>
+        </div>
+        <p>Mastered core full-stack methodologies, transformed wireframes into responsive interfaces, contributed to client-facing projects, collaborated via Git/GitHub, and resolved front-end and back-end bugs.</p>
+        <div class="chips" style="margin-top:12px">
+          <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="reveal">
+    <div class="section-head">
+      <div class="kicker">04 — Projects</div>
+      <h2>Things I've built</h2>
+      <p class="sub">Industrial systems, defense platforms, computer vision, and full-stack web apps.</p>
+    </div>
+    <div class="projects">
+      <article class="proj" style="--glow: rgba(74,184,255,.2)">
+        <div class="proj-head">
+          <div class="proj-ico">🏭</div>
+          <div>
+            <h3>Factory 4.0 — Factory Management System</h3>
+            <span class="badge wip">In Progress</span>
+          </div>
+        </div>
+        <p>Industry 4.0 platform unifying camera-based stack-light detection, serial machine control, MQTT messaging, and real-time OEE analytics.</p>
+        <ul>
+          <li>Python + OpenCV HSV stack-light detection with temporal stability filtering</li>
+          <li>ISA-95 hierarchy dashboard with OEE, shifts &amp; MQTT WebSocket updates</li>
+          <li>Industrial C HTTP server over serial for program transfer &amp; cycle control</li>
+          <li>95% reduction in manual monitoring · 24/7 logging</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">C</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">MariaDB</span>
+          <span class="chip">MQTT</span><span class="chip">Raspberry Pi</span><span class="chip">OpenCV</span>
+        </div>
+      </article>
+
+      <article class="proj" style="--glow: rgba(49,230,161,.18)">
+        <div class="proj-head">
+          <div class="proj-ico">🤖</div>
+          <div>
+            <h3>Industrial AI — Metal Plate Defect Inspector</h3>
+            <span class="badge wip">In Progress</span>
+          </div>
+        </div>
+        <p>Unsupervised anomaly detection for automated quality assurance in automotive manufacturing.</p>
+        <ul>
+          <li>One-class learning on normal samples — zero defect labeling cost</li>
+          <li>PatchCore + ResNet-18 localization with real-time heatmaps</li>
+          <li>Gradio dashboard with sensitivity controls</li>
+          <li>Millisecond inference for high-volume production QA</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">PyTorch</span><span class="chip">OpenCV</span><span class="chip">PatchCore</span>
+          <span class="chip">ResNet-18</span><span class="chip">Gradio</span><span class="chip">NumPy</span>
+        </div>
+      </article>
+
+      <article class="proj wide" style="--glow: rgba(124,107,255,.2)">
+        <div class="proj-head">
+          <div class="proj-ico">📋</div>
+          <div>
+            <h3>IETM Level 4/5 Platform — Indian Navy Radar Systems</h3>
+            <span class="badge wip">Defense · In Progress</span>
+          </div>
+        </div>
+        <p>Database-driven Interactive Electronic Technical Manual (JSG 0852:2019 compliant) with 3D fault diagnosis, offline AI assistant, and 200+ language support — built for air-gapped / shipboard deployment.</p>
+        <ul>
+          <li>PHP 8 + MySQL + JS + Three.js engine (~13.7k LOC), Level 4/5 compliant</li>
+          <li>DB-driven YES/NO fault-diagnosis expert system: 8 root faults / 56 nodes / 159 steps</li>
+          <li>3D viewer with part hotspots, exploded views &amp; deep-linking</li>
+          <li>Offline Ollama RAG assistant + M2M100 multilingual (202 language packs)</li>
+          <li>5 roles RBAC, CSRF middleware, content-access audit logging</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">PHP 8</span><span class="chip">MySQL</span><span class="chip">Three.js</span><span class="chip">model-viewer</span>
+          <span class="chip">Ollama RAG</span><span class="chip">M2M100</span><span class="chip">Apache</span><span class="chip">Puppeteer</span>
+        </div>
+      </article>
+
+      <article class="proj" style="--glow: rgba(255,107,139,.18)">
+        <div class="proj-head">
+          <div class="proj-ico">🛰️</div>
+          <div>
+            <h3>GPS-Denied VIO Navigation Stack</h3>
+            <span class="badge wip">Embedded · In Progress</span>
+          </div>
+        </div>
+        <p>Real-time Visual-Inertial Odometry on an SL1680 companion computer interfacing ArduPilot over MAVLink — enabling waypoint hold, takeoff and landing without GPS.</p>
+        <ul>
+          <li>Lucas–Kanade optical flow + IMU fusion at 30 Hz</li>
+          <li>Complementary filter in NED frame, graceful flow-loss degradation</li>
+          <li>PID waypoint controller + GUIDED takeoff/hold/land state machine</li>
+          <li>Gazebo SITL harness &amp; automated flight-log verification (~20 checks)</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">OpenCV</span><span class="chip">MAVLink</span>
+          <span class="chip">ArduPilot</span><span class="chip">pyusb</span><span class="chip">Gazebo SITL</span>
+        </div>
+      </article>
+
+      <article class="proj" style="--glow: rgba(255,207,92,.16)">
+        <div class="proj-head">
+          <div class="proj-ico">🛡️</div>
+          <div>
+            <h3>GuardDef — Web Platform</h3>
+            <span class="badge done">Completed</span>
+          </div>
+        </div>
+        <p>Professional enterprise platform engineered from database schema to high-performance client interface.</p>
+        <ul>
+          <li>Pixel-perfect responsive UI for multi-device usage</li>
+          <li>Secure RESTful APIs for complex data &amp; user interactions</li>
+          <li>Optimized end-to-end lifecycle — faster responses &amp; rendering</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">MariaDB</span><span class="chip">REST API</span><span class="chip">Docker</span>
+        </div>
+      </article>
+
+      <article class="proj" style="--glow: rgba(74,184,255,.2)">
+        <div class="proj-head">
+          <div class="proj-ico">📷</div>
+          <div>
+            <h3>SanStudio — Photography &amp; Photoshoots</h3>
+            <span class="badge done">Completed</span>
+          </div>
+        </div>
+        <p>End-to-end photography booking platform with real-time calendar, image uploads, and admin dashboard.</p>
+        <ul>
+          <li>React frontend + Node.js backend + MariaDB</li>
+          <li>Cloudinary uploads &amp; responsive Tailwind UI</li>
+          <li>Dockerized local dev · automated Netlify deployment</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">MariaDB</span>
+          <span class="chip">Cloudinary</span><span class="chip">Tailwind</span><span class="chip">Docker</span>
+        </div>
+        <a class="link" href="https://ui-design-alfajores-ac09a8.netlify.app" target="_blank" rel="noopener">Live Demo ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact reveal" id="contact">
+    <div class="kicker">05 — Contact</div>
+    <h2>Let's build something great.</h2>
+    <p>I'm open to full-time roles, freelance work, and interesting collaborations in web development, AI/CV, and IoT.</p>
+    <div class="contact-row">
+      <a class="contact-card" href="mailto:sawanjoshi04@gmail.com"><span class="ic">✉</span> sawanjoshi04@gmail.com</a>
+      <a class="contact-card" href="tel:+917302844924"><span class="ic">☎</span> +91 7302844924</a>
+      <a class="contact-card" href="https://linkedin.com/in/sawanjoshi04" target="_blank" rel="noopener"><span class="ic">in</span> LinkedIn</a>
+      <a class="contact-card" href="https://github.com/sawanjoshi04" target="_blank" rel="noopener"><span class="ic">⌘</span> GitHub</a>
+      <a class="contact-card" href="https://my-portfolio-inky-six-89.vercel.app/" target="_blank" rel="noopener"><span class="ic">🌐</span> Portfolio</a>
+    </div>
+  </section>
+
+  <footer>
+    Designed &amp; built with <span class="heart">♥</span> by Sawan Joshi · © <span id="yr"></span>
+  </footer>
+</main>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
