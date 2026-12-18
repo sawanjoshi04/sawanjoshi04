@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4AB8FF,100:0A0A0A&height=210&section=header&text=SAWAN%20JOSHI&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%E2%80%A2%20AI%2FCV%20%E2%80%A2%20IoT%20%26%20Automation&descAlignY=58&descSize=18" width="100%" alt="Sawan Joshi Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4AB8FF,100:0A0A0A&height=210&section=header&text=SAWAN%20JOSHI&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%2FCV%20%7C%20IoT%20and%20Automation&descAlignY=58&descSize=18" width="100%" alt="Sawan Joshi Banner" />
 </div>
 
 <div align="center">
