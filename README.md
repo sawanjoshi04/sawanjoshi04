@@ -1,10 +1,10 @@
 ﻿<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4AB8FF,100:0A0A0A&height=210&section=header&text=SAWAN%20JOSHI&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%2FCV%20%7C%20IoT%20and%20Automation&descAlignY=58&descSize=18" width="100%" alt="Sawan Joshi Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4AB8FF,100:0A0A0A&height=210&section=header&text=SAWAN%20JOSHI&fontSize=62&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Junior%20Software%20Developer%20%7C%20AI%2FCV%20%7C%20IoT%20and%20Automation&descAlignY=58&descSize=18" width="100%" alt="Sawan Joshi Banner" />
 </div>
 
 <div align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4AB8FF&center=true&vCenter=true&width=720&lines=Software+Developer+%40+Skywarden;React+%7C+Node.js+%7C+Python+%7C+AI%2FCV+%7C+IoT;Building+scalable+web+apps+%26+monitoring+systems;Turning+complex+problems+into+clean+solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4AB8FF&center=true&vCenter=true&width=720&lines=Junior+Software+Developer+%40+Skywarden;React+%7C+Node.js+%7C+Python+%7C+AI%2FCV+%7C+IoT;Building+scalable+web+apps+%26+monitoring+systems;Turning+complex+problems+into+clean+solutions" alt="Typing SVG" />
   </a>
 </div>
 
@@ -34,9 +34,9 @@
 
 ## 👋 About Me
 
-Hi, I'm **Sawan Joshi** — a Software Developer from India who loves building practical software that solves real-world problems. I work across the **MERN stack**, **Python**, **AI/Computer Vision**, and **IoT/industrial systems**, from pixel-perfect React interfaces to backend APIs, databases, and hardware-connected dashboards.
+Hi, I'm **Sawan Joshi** — a Junior Software Developer from India who loves building practical software that solves real-world problems. I work across the **MERN stack**, **Python**, **AI/Computer Vision**, and **IoT/industrial systems**, from pixel-perfect React interfaces to backend APIs, databases, and hardware-connected dashboards.
 
-- 💼 Currently working as **Software Developer @ Skywarden** (Dec 2026 – Present)
+- 💼 Currently working as **Junior Software Developer @ Skywarden** (Dec 2026 – Present)
 - 🏢 Previously with **Maaktek Solutions** (Dec 2025 – Nov 2026)
 - 🎓 **MCA** — Graphic Era Hill University, Haldwani (2023 – 2025)
 - 🎓 **BCA** — Amrapali Institute of Technology & Science, Haldwani (2020 – 2023)
