@@ -29,7 +29,7 @@
 
 Hi, I'm **Sawan Joshi** — a Software Developer from India who loves building practical software that solves real-world problems. I work across the **MERN stack**, **Python**, **AI/Computer Vision**, and **IoT/industrial systems**, from pixel-perfect React interfaces to backend APIs, databases, and hardware-connected dashboards.
 
-- 💼 Currently working as **Junior Software Developer @ Skywarden** (Dec 2026 – Present)
+- 💼 Currently working as **Software Developer @ Skywarden** (Dec 2026 – Present)
 - 🏢 Previously with **Maaktek Solutions** (Dec 2025 – Nov 2026)
 - 🎓 **MCA** — Graphic Era Hill University, Haldwani (2023 – 2025)
 - 🎓 **BCA** — Amrapali Institute of Technology & Science, Haldwani (2020 – 2023)
