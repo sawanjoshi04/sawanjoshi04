@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4AB8FF&center=true&vCenter=true&width=720&lines=Junior+Software+Developer+%40+Skywarden;React+%7C+Node.js%2FExpress+%7C+Python;HTML5+%7C+CSS3+(Tailwind)+%7C+JavaScript;PyTorch+%7C+OpenCV+%7C+AI%2FComputer+Vision" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4AB8FF&center=true&vCenter=true&width=720&lines=Junior+Software+Developer+%40+Skywarden+%28Pagariya+Group%29;React+%7C+Node.js%2FExpress+%7C+Python;HTML5+%7C+CSS3+(Tailwind)+%7C+JavaScript;PyTorch+%7C+OpenCV+%7C+AI%2FComputer+Vision" alt="Typing SVG" />
   </a>
 </div>
 
@@ -109,10 +109,10 @@
 
 ## 💼 Professional Experience
 
-### Junior Software Developer — Skywarden
+### Junior Software Developer — Skywarden (Pagariya Group)
 `Dec 01, 2026 – Present`
 
-Working as Junior Software Developer on full-stack web development, building scalable applications, and contributing to innovative software solutions.
+Working as Junior Software Developer at Skywarden (Pagariya Group), building scalable full-stack web applications and contributing to innovative software solutions.
 
 - **Full-Stack Development:** Building scalable web applications using modern tech stacks.
 - **Software Engineering:** Writing clean, maintainable code following best practices.
