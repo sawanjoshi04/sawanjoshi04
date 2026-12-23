@@ -198,6 +198,8 @@
     .job-top { flex-direction: column; gap: 4px; }
     .shots { grid-template-columns: repeat(2, 1fr); }
   }
+  .company-link { color: inherit; text-decoration: underline; text-decoration-color: rgba(74,184,255,.55); text-underline-offset: 3px; transition: color .25s; }
+  .company-link:hover { color: var(--accent); text-decoration-color: currentColor; }
 </style>
 </head>
 <body>
@@ -224,8 +226,8 @@
   <section class="hero" style="padding-bottom:20px">
     <div>
       <h1>Sawan <span class="grad">Joshi</span></h1>
-      <div class="role">Junior Software Developer <span class="muted">@ Sky Wardens (Pagariya Group)</span></div>
-      <p class="lead">Working as Junior Software Developer at Sky Wardens (Pagariya Group), building scalable full-stack web applications and contributing to innovative software solutions.</p>
+      <div class="role">Junior Software Developer <span class="muted">@ Sky Wardens (<a href="https://pagariyagroup.com/" target="_blank" rel="noopener" class="company-link">Pagariya Group</a>)</span></div>
+      <p class="lead">Working as Junior Software Developer at Sky Wardens (<a href="https://pagariyagroup.com/" target="_blank" rel="noopener" class="company-link">Pagariya Group</a>), building scalable full-stack web applications and contributing to innovative software solutions.</p>
       <div class="hero-actions">
         <a class="btn primary" href="https://my-portfolio-inky-six-89.vercel.app/" target="_blank" rel="noopener">Portfolio ↗</a>
         <a class="btn" href="mailto:sawanjoshi04@gmail.com">✉ Email</a>
@@ -244,7 +246,7 @@
       </div>
       <div class="id-lines">
         <div><span class="k">const</span> role = <span class="s">"Junior Software Developer"</span>;</div>
-        <div><span class="k">const</span> company = <span class="s">"Sky Wardens (Pagariya Group)"</span>;</div>
+        <div><span class="k">const</span> company = <span class="s">"Sky Wardens (<a href="https://pagariyagroup.com/" target="_blank" rel="noopener" class="company-link">Pagariya Group</a>)"</span>;</div>
         <div><span class="k">const</span> languages = [<span class="s">"JavaScript"</span>, <span class="s">"Python"</span>];</div>
         <div><span class="k">const</span> stack = [<span class="s">"React"</span>, <span class="s">"Node.js/Express"</span>];</div>
         <div><span class="k">const</span> database = <span class="s">"MariaDB/MySQL"</span>;</div>
@@ -349,11 +351,11 @@
         <div class="job-top">
           <div>
             <h3>Junior Software Developer</h3>
-            <div class="co">Sky Wardens (Pagariya Group)</div>
+            <div class="co">Sky Wardens (<a href="https://pagariyagroup.com/" target="_blank" rel="noopener" class="company-link">Pagariya Group</a>)</div>
           </div>
           <div class="when">Dec 01, 2026 – Present</div>
         </div>
-        <p>Working as Junior Software Developer at Sky Wardens (Pagariya Group), building scalable full-stack web applications and contributing to innovative software solutions.</p>
+        <p>Working as Junior Software Developer at Sky Wardens (<a href="https://pagariyagroup.com/" target="_blank" rel="noopener" class="company-link">Pagariya Group</a>), building scalable full-stack web applications and contributing to innovative software solutions.</p>
         <ul>
           <li><b>Full-Stack Development:</b> Building scalable web applications using modern tech stacks.</li>
           <li><b>Software Engineering:</b> Writing clean, maintainable code following best practices.</li>

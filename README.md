@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://readme-typing-svg.demolab.com">
+  <a href="https://pagariyagroup.com/" target="_blank">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4AB8FF&center=true&vCenter=true&width=720&lines=Junior+Software+Developer+%40+Sky+Wardens+%28Pagariya+Group%29;React+%7C+Node.js%2FExpress+%7C+Python;HTML5+%7C+CSS3+(Tailwind)+%7C+JavaScript;PyTorch+%7C+OpenCV+%7C+AI%2FComputer+Vision" alt="Typing SVG" />
   </a>
 </div>
@@ -109,10 +109,10 @@
 
 ## 💼 Professional Experience
 
-### Junior Software Developer — Sky Wardens (Pagariya Group)
+### Junior Software Developer — Sky Wardens ([Pagariya Group](https://pagariyagroup.com/))
 `Dec 01, 2026 – Present`
 
-Working as Junior Software Developer at Sky Wardens (Pagariya Group), building scalable full-stack web applications and contributing to innovative software solutions.
+Working as Junior Software Developer at Sky Wardens ([Pagariya Group](https://pagariyagroup.com/)), building scalable full-stack web applications and contributing to innovative software solutions.
 
 - **Full-Stack Development:** Building scalable web applications using modern tech stacks.
 - **Software Engineering:** Writing clean, maintainable code following best practices.
